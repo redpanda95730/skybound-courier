@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skybound Courier</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; background: #101623; color: #e8eef7;
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    display: flex; flex-direction: column; align-items: center;
+    justify-content: center; padding: 18px 10px 26px;
+  }
+  h1 {
+    margin: 0 0 4px; font-size: 34px; letter-spacing: 4px; font-weight: 800;
+    color: #ffd166; text-shadow: 0 2px 0 #b3541e, 0 4px 14px rgba(0,0,0,.55);
+  }
+  .tagline { margin: 0 0 14px; color: #9fb3cc; font-size: 14px; letter-spacing: 1px; }
+  #game {
+    width: min(1024px, 96vw); height: auto; display: block;
+    border: 3px solid #2b3a55; border-radius: 10px;
+    box-shadow: 0 18px 50px rgba(0,0,0,.6); background: #87b5dd;
+    touch-action: none; cursor: pointer;
+  }
+  .controls {
+    margin-top: 14px; max-width: 1024px; text-align: center;
+    color: #c4d2e6; font-size: 14px; line-height: 1.9;
+  }
+  .controls b {
+    background: #22304a; border: 1px solid #3c5074; border-bottom-width: 3px;
+    border-radius: 5px; padding: 1px 7px; font-family: ui-monospace, monospace;
+    font-size: 13px; color: #fff;
+  }
+</style>
+</head>
+<body>
+  <h1>SKYBOUND COURIER</h1>
+  <p class="tagline">Fly the mail through golden rings — mind your fuel, mind your airspeed.</p>
+  <canvas id="game" width="1024" height="600"></canvas>
+  <div class="controls">
+    <b>&uarr;</b>/<b>W</b> climb &nbsp; <b>&darr;</b>/<b>S</b> dive &nbsp;
+    <b>&rarr;</b>/<b>D</b>/<b>Space</b> throttle &nbsp; <b>&larr;</b>/<b>A</b> brake &nbsp;
+    <b>Enter</b> start &nbsp; <b>P</b> pause &nbsp; <b>R</b> restart &nbsp; <b>M</b> mute<br>
+    Or drag with mouse / touch to steer. Thread the rings, grab stars and fuel,
+    dodge storm balloons and spiky mines — and never let her stall.
+  </div>
+  <script src="src/config.js"></script>
+  <script src="src/audio.js"></script>
+  <script src="src/state.js"></script>
+  <script src="src/input.js"></script>
+  <script src="src/spawning.js"></script>
+  <script src="src/update.js"></script>
+  <script src="src/render.js"></script>
+  <script src="src/hud.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>
